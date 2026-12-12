@@ -1,0 +1,7 @@
+url: https://github.com/Kelsonz/dsh-workspace-status
+name: Kelsonz/dsh-workspace-status
+category: ui
+description:
+  en: Shows a live session-activity badge on each sidebar Workspace folder row, so folded Workspace groups still reveal how many sessions are running or waiting for you.
+  zh: 在侧边栏的工作区文件夹行上显示实时状态徽标：折叠分组后仍能看到有几个会话正在运行、几个在等你处理。
+icon: https://raw.githubusercontent.com/Kelsonz/dsh-workspace-status/main/assets/icon-180.png
